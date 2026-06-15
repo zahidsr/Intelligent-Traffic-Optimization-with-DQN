@@ -59,7 +59,7 @@ Uygulama açıldığında:
 - **Reward (Ödül):** Bekleyen toplam araç sayısıyla orantılı bir ceza (negatif ödül), yeşil ışıkta geçen araç sayısına bağlı pozitif ödül ve gereksiz faz değişikliklerini cezalandıran küçük bir eksi puanın toplamıdır.
 
 ## 📝 Yazar
-**Arif Zahid Yüksel** (232701109)
+**Arif Zahid Yüksel**
 
 ---
 *Bu proje, üniversite pekiştirmeli öğrenme dersi kapsamında geliştirilmiştir.*
